@@ -1,0 +1,8 @@
+{
+  "name": "Lavi1pro",
+  "description": "An elegant, voice-powered expense and income tracker designed for an effortless user experience. Simply speak your transactions, and let AI handle the categorization and data entry. Note: This is a web-based mockup of a native iOS application and does not include native build configurations (like Capacitor or APK builds).",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
